@@ -1,0 +1,67 @@
+.appContainer {
+  background-color: rgb(255, 253, 253); /* Белый фон контейнера */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Тень под контейнером */
+  padding: 20px; /* Внутренние отступы */
+  padding-bottom: 80px;
+  padding-top: 80px;
+  border-radius: 8px; /* Скругление углов */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 50%; /* Ширина контейнера */
+  margin: 100px auto; /* Центрирование по горизонтали и небольшой отступ сверху */
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.label {
+  padding-bottom: 60px;
+  font-size: 2rem;
+}
+
+.input {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.buttonAction {
+  background-color: #4caf50; /* Зеленый цвет кнопки */
+  color: white; /* Цвет текста */
+  width: 100%;
+  border: none; /* Без рамок */
+  padding: 10px 20px; /* Внутренние отступы */
+  border-radius: 5px; /* Скругление углов */
+  margin: 3px 0; /* Отступ между кнопками */
+  cursor: pointer; /* Изменение курсора при наведении */
+}
+
+.button {
+  background-color: #4caf50; /* Зеленый цвет кнопки */
+  color: white; /* Цвет текста */
+  width: 60%;
+  border: none; /* Без рамок */
+  padding: 10px 20px; /* Внутренние отступы */
+  border-radius: 5px; /* Скругление углов */
+  margin: 3px 0; /* Отступ между кнопками */
+  cursor: pointer; /* Изменение курсора при наведении */
+}
+
+.button:hover {
+  background-color: darkgreen; /* Темно-зеленый при наведении */
+}
+
+@media (max-width: 430px) {
+  .appContainer {
+    padding: 20px;
+    width: auto;
+  }
+}

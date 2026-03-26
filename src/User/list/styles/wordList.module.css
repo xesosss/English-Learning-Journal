@@ -1,0 +1,36 @@
+.sectionTitle {
+  color: #4caf50;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+.wordListSection {
+  background-color: white;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.empty {
+  text-align: center;
+  color: rgb(110, 110, 110);
+  font-size: 3rem;
+}
+
+.select {
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  border-color: #4caf50;
+}
+
+.separator {
+  background-color: black;
+  height: 1px;
+  opacity: 30%;
+}
+
+.search {
+  margin-top: 25px;
+}

@@ -1,0 +1,76 @@
+@keyframes slideIn {
+  from {
+    transform: translate(100%, -100%);
+    opacity: 0;
+  }
+  to {
+    transform: translate(0, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideOut {
+  from {
+    transform: translate(0, 0);
+    opacity: 1;
+  }
+  to {
+    transform: translate(100%, -100%);
+    opacity: 0;
+  }
+}
+
+.popupList {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.popup {
+  position: relative;
+  top: 0;
+  right: 0;
+  width: 250px;
+  text-align: center;
+  color: white;
+  padding: 20px 80px;
+  margin-top: 1rem;
+  margin-right: 1rem;
+  border-radius: 15px;
+
+  z-index: 1000;
+}
+.error {
+  background-color: rgba(248, 79, 79, 0.822);
+}
+.notice {
+  background-color: rgba(93, 248, 79, 0.822);
+}
+
+.popup p {
+  font-size: 21px;
+
+  margin: 0;
+}
+
+.show {
+  animation: slideIn 0.5s ease-in-out forwards;
+}
+
+.hide {
+  animation: slideOut 0.5s ease-in-out forwards;
+}
+
+@media (max-width: 430px) {
+  .popup {
+    width: auto;
+    margin-right: 0;
+  }
+  .popupList {
+    right: 0;
+  }
+}
